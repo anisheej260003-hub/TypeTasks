@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypeTasks - My Task Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>TypeTasks</h1>
+      <p>Organize your tasks. Stay productive.</p>
+    </header>
+
+    <div class="add-row">
+      <input
+        type="text"
+        id="title"
+        placeholder="Add a new task..."
+      >
+      <button id="add">Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="todo">To Do</button>
+      <button data-filter="in-progress">In Progress</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
